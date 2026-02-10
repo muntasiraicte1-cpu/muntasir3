@@ -1,1 +1,2 @@
 Modified file A
+modified at stage 3
